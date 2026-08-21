@@ -1,0 +1,58 @@
+{
+  "total_queries": 50,
+  "target_sla_under_200ms_percent": 98.0,
+  "total_latency_breakdown": {
+    "min": 0.3,
+    "p50": 0.4,
+    "p70": 0.56,
+    "p90": 1.12,
+    "p99": 105.38,
+    "p100_max": 202.59,
+    "mean": 4.7
+  },
+  "stt_percentiles": {
+    "min": 0.06,
+    "p50": 0.08,
+    "p70": 0.11,
+    "p90": 0.16,
+    "p99": 1.36,
+    "p100_max": 2.37,
+    "mean": 0.15
+  },
+  "embedding_percentiles": {
+    "min": 0.5,
+    "p50": 0.5,
+    "p70": 0.5,
+    "p90": 0.52,
+    "p99": 41.61,
+    "p100_max": 80.04,
+    "mean": 2.14
+  },
+  "retrieval_percentiles": {
+    "min": 0.21,
+    "p50": 0.28,
+    "p70": 0.38,
+    "p90": 0.85,
+    "p99": 104.03,
+    "p100_max": 200.11,
+    "mean": 4.51
+  },
+  "llm_percentiles": {
+    "min": 0.0,
+    "p50": 0.0,
+    "p70": 0.0,
+    "p90": 0.0,
+    "p99": 0.0,
+    "p100_max": 0.0,
+    "mean": 0.0
+  },
+  "guardrail_percentiles": {
+    "min": 0.02,
+    "p50": 0.02,
+    "p70": 0.03,
+    "p90": 0.05,
+    "p99": 0.12,
+    "p100_max": 0.14,
+    "mean": 0.03
+  }
+}
